@@ -45,3 +45,27 @@ A party popper is a pyrotechnic device commonly used at parties. It emits a loud
 ##### Image courtesy: Simon monk
 
 HC‐05 module is an easy to use Bluetooth SPP (Serial Port Protocol) module,designed for transparent wireless serial connection setup.The HC-05 Bluetooth Module can be used in a Master or Slave configuration, making it a great solution for wireless communication.This serial port bluetooth module is fully qualified Bluetooth V2.0+EDR (Enhanced Data Rate) 3Mbps Modulation with complete 2.4GHz radio transceiver and baseband. It uses CSR Bluecore 04‐External single chip Rluetooth system with CMOS technology and with AFH (Adaptive Frequency Hopping Feature). The Bluetooth module HC-05 is a MASTER/SLAVE module.By default the factory setting is SLAVE.The Role of the module (Master or Slave) can be configured only by AT COMMANDS.The slave modules cannot initiate a connection to another Bluetooth device, but can accept connections.Master module can initiate a connection to other devices.The user can use it simply for a serial port replacement to establish connection between MCU and GPS, PC to your embedded project, etc.
+
+***
+# Video Reference:
+1. https://www.youtube.com/watch?v=i5jWMv9Xa98&list=WL&index=3&t=0s
+2. https://www.youtube.com/watch?v=SLf3RHcn0Lw&t=89s
+3. https://www.youtube.com/watch?v=nuM2Jw78u8Y
+4. https://www.youtube.com/watch?v=ek7FXc4NIbI&t=27s
+5. https://www.youtube.com/watch?v=5SvRolROPxA
+6. https://www.youtube.com/watch?v=OhnxU8xALtg
+7. https://www.youtube.com/watch?v=tObOW1U2qQw&t=417s
+
+***
+# Website/Blog Reference:
+1. https://www.instructables.com/id/Quick-Arduino-MIDI-Laser-
+2. https://www.instructables.com/id/Arduino-Laser-Harp-1/
+3. https://blog.arduino.cc/2019/08/19/horizontal-laser-harp-is-like-none-youve-ever-seen-before/
+4. https://create.arduino.cc/projecthub/electropeak/getting-started-with-hc-05-bluetooth-module-arduino-e0ca81
+5. http://www.circuitstoday.com/interface-gsm-module-with-arduino
+
+***
+# Article Reference:
+1. https://www.researchgate.net/publication/332835074_Research_Paper_On_Home_Automation_Using_Arduino
+2. https://pdfs.semanticscholar.org/a5ec/d317f18f960af8330773101586247f48ff5c.pdf
+3. https://makezine.com/projects/laser-harp/
