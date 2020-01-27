@@ -1,12 +1,4 @@
-# Requirement
-### "Design a decorative device which is controlled by the users commands and which is interactive with the user, it should be portable and user friendly. Weight of the device must not exceed more than 1 kg and should work for a minimum time of 3 hours. Budget to build the device must not exceed more than Rs 3000, it must atleast include 2-3 unique features in it. Device should have a interactive audio system, lighting pattern should be operable remotely and the popper blasting is wirelessly controlled(bluetooth/wifi)."
 
-***
-# Description
-#### Basically this project as three separate functions
-1. Lightings controlled by user remotely
-2. Poppers must blast on users command via bluetooth or wifi
-3. Interactive musical instrument (Laser Harp)
 
 ***
 # Existing solutions to the requirement
