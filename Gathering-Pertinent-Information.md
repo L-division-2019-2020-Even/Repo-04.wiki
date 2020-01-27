@@ -20,4 +20,6 @@ Developers have also used a application known has prosessing. Processing is a fl
 
 
 Control or schedule lights to turn on/off at certain times from anywhere in the world has become an easy thing using a standard web browser or smartphone.It was primarily designed for making and receiving calls & text messages, but it has become the whole world after the Smart phone comes into the picture. In this project we are building a lighting system, where one can control the lights, using the simple GSM based phone, just by sending SMS or by calling through the user's phone.The old GSM phone will work to switch ON and OFF the lights from anywhere.
+
+
 ![](https://circuitdigest.com/sites/default/files/projectimage_mic/GSM-Based-Home-Automation-System-using-Arduino.jpg)
