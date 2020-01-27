@@ -9,7 +9,7 @@ Question|Answer|Objective/Function/Constraint
 |2. Should the device  be fixed or portable?|It must be portable|Objective
 |3. What should be the maximum weight of the machine?|It should not exceed 1 kg|Constraints
 |4. Should the device be user friendly?|yes|Objective
-|5. What other features are expected?|* It must have a popper * It must have a playable musical instrument with it * The lighting pattern must be operable remotely|Function
+|5. What other features are expected?|* It must have a popper * It must have a playable musical instrument with it * The lighting pattern must be operated remotely|Function
 |6. What type of musical instrument is required?|More like a keyboard or harp|Function
 |7. How should the popper be operated?|It must be wirelessly operated|Function
 |8. How much device can cost?|Try to make it with in Rs 3000|Constraint
