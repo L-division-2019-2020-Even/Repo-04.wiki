@@ -18,7 +18,7 @@ Interactions|Remote lighting Unit|Auto popping unit
 |spatial interaction|1|0
 
 
- # Sub-system 3: Auto popping Unit
+# Sub-system 3: Auto popping Unit
 Interactions|Musical Unit|remote lighting unit
 |---|---|---|
 |Data interaction|0|0
