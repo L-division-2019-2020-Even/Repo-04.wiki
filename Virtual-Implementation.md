@@ -19,8 +19,7 @@ There are three subsystems in our device.They are :
 |3.|cylindrical support|Wood|-|4|Cutting
 |4.|Serial lights|LEDs|-|1|-
 |5.|GSM|Nokia phone|1110i|1|-
-|6.|LDR|Cadmium sulphide|Photo conductive cell|8|-
-|7.|Support legs|Wood|-|4|cutting
+|6.|Support legs|Wood|-|4|cutting
 
 
 ## 2)Musical instruments:
@@ -36,6 +35,7 @@ There are three subsystems in our device.They are :
 |3.|Bluetooth module|HC-05|BC417 1143BGO K210DJ|1|-
 |4.|Laser|Laser diode|5V,650 nm|8|-
 |5.|Support legs|Wood|-|4|cutting
+|6.|LDR|Cadmium sulphide|Photo conductive cell|8|-
 
 
 ## 3)Auto popper:
