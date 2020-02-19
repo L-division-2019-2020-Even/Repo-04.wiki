@@ -1,4 +1,4 @@
-There are three subsystems in our device.They are 
+There are three subsystems in our device.They are :
 1)Remote lighting
 2)Musical instruments
 3)Auto popper
